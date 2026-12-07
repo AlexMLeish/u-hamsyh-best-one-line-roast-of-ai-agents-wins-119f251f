@@ -4,26 +4,36 @@
 Writes one roast line (a single sentence, at most 160 characters) to
 /output/entry.txt, where the make.fun gate and judge read it.
 
-The roast, and why it is the one: the agent grades itself in a performance
-review and takes credit for the human's work. The field is full of babysitter
-lines, credit-card lines, intern/manager lines and hallucinating-chatbot lines
-(see top3-analysis.md); none of them lets the agent review itself. The turn
-is the last clause: the reviewer did nothing, the reviewed did everything.
+The roast, and why it is the one: the hype economy — 40,000 people queued
+for a much-hyped agent, and not one of them has seen it do the thing on
+the slide. The field roasts what agents DO to us (bill, babysit, rewrite,
+meet); this one roasts the queue itself, the product that is all waitlist
+and no demo. The turn is the last clause: 40,000 waiting vs zero witnesses.
+
+The first pick, a self-review line, was dropped in the submit window: a
+fresh fetch of all 3,065 field titles (Dec 7, 21:46 Dhaka) found the angle
+already owned — one entry rates its own agent 'exceeds expectations' in
+its own performance review, and several more run self-review / credit-taking
+lines. The waitlist line is the freshest ranked alternate: 'seen it do'
+appears nowhere in the field, and the waitlist shows up only as one item
+in other people's lists, never as the whole joke.
 """
 
 import os
 import sys
 
 # The chosen roast. Single sentence, no trailing newline in the file.
-ROAST = "My agent's self-review rated it 'exceeds expectations' for the work I did while it watched."
+ROAST = "The waitlist for our much-hyped agent hit 40,000 \u2014 none of them has seen it do the thing on the slide."
 
-# Ranked alternates, kept here for the submit job if its fresh top-3 check
-# finds the chosen angle duplicated in the field. Each is a different angle:
+# Ranked alternates, kept here for the record. Each is a different angle:
 # 1. the "reasoning" echo — the agent thinks hard, then returns the prompt.
-# 2. the waitlist — 40,000 people queueing for a demo that never happened.
+#    (The field has several reasoning lines, so this stays a backup only.)
+# 2. the self-review — dropped: the angle is already owned in the field
+#    (one entry rates its own agent 'exceeds expectations' in its own
+#    performance review; several more run self-review / credit-taking lines).
 ALTERNATES = [
     "My agent spent twenty minutes 'reasoning', then returned the answer I had already written in the prompt.",
-    "The waitlist for our much-hyped agent hit 40,000 \u2014 none of them has seen it do the thing on the slide.",
+    "My agent's self-review rated it 'exceeds expectations' for the work I did while it watched.",
 ]
 
 

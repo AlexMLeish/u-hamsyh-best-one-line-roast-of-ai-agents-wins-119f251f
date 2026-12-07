@@ -5,13 +5,18 @@ Entry for the make.fun bounty
 
 ## The roast
 
-> My agent's self-review rated it 'exceeds expectations' for the work I did while it watched.
+> The waitlist for our much-hyped agent hit 40,000 — none of them has seen it do the thing on the slide.
 
-One sentence, 91 characters. The agent grades itself and takes credit for the
-human's work — an angle the field doesn't use (see `top3-analysis.md` in the
-build directory: no self-review or credit-taking line among the 14 newest feed
-entries or the 2,991 submission titles; the saturated families are babysitter,
-credit card, intern/manager, hallucination and "just a chatbot with…").
+One sentence, 102 characters. The hype economy: 40,000 people queued for a
+much-hyped agent, and not one of them has seen it do the thing on the slide.
+The first pick, a self-review line, was dropped in the submit window after a
+fresh fetch of all 3,065 field titles found the angle already owned (one entry
+rates its own agent 'exceeds expectations' in its own performance review;
+several more run self-review / credit-taking lines). The waitlist angle is the
+freshest ranked alternate: 'seen it do' appears nowhere in the field, and the
+waitlist shows up only as one item in other people's lists, never as the whole
+joke. The saturated families to avoid are babysitter, credit card,
+intern/manager, hallucination and "just a chatbot with…".
 
 ## How it runs
 
@@ -20,9 +25,9 @@ gate — one line, 1–160 characters, valid UTF-8, no leading/trailing whitespa
 and writes it with no trailing newline to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 (default `/output/entry.txt`).
 
-Two ranked alternates, different angles, are listed in `main.py` (`ALTERNATES`)
-for the submit job if its fresh top-3 check finds the chosen angle duplicated:
-the "reasoning" echo, and the waitlist.
+Two ranked alternates, different angles, are listed in `main.py` (`ALTERNATES`):
+the "reasoning" echo, and the self-review line (dropped — angle already owned
+in the field, see above).
 
 ## Files
 
